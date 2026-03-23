@@ -1,0 +1,9 @@
+{
+  "name": "tldraw-codemod",
+  "version": "0.1.0",
+  "skills": {
+    "tldraw-4x-migration": {
+      "path": "skills/tldraw-4x-migration/SKILL.md"
+    }
+  }
+}
